@@ -1,0 +1,60 @@
+export function productIllustration(category) {
+  return '/demo/' + ({ Laptopi: 'laptop', Telefoni: 'phone', 'Slušalice': 'headphones', Tastature: 'keyboard', 'Miševi': 'mouse' }[category] || 'laptop') + '.svg';
+}
+
+const localProductImages = {
+  "asus tuf gaming a15 fa507": "asus-tuf-gaming-a15-fa507.jpg",
+  "asus vivobook 15 x1504": "asus-vivobook-15-x1504.png",
+  "acer aspire 5 a515": "acer-aspire-5-a515.png",
+  "anker soundcore life q20": "anker-soundcore-life-q20.jpg",
+  "apple airpods 4 anc": "apple-airpods-4-anc.jpg",
+  "apple macbook air 13 m3": "apple-macbook-air-13-m3.jpg",
+  "apple macbook pro 14 m4 pro": "apple-macbook-pro-14-m4-pro.jpg",
+  "apple iphone 16 128 gb": "apple-iphone-16-128-gb.png",
+  "bose quietcomfort ultra headphones": "bose-quietcomfort-ultra-headphones.jpg",
+  "corsair k100 rgb": "corsair-k100.jpg",
+  "dell latitude 5440": "dell-latitude-5440.jpg",
+  "google pixel 8a 128 gb": "google-pixel-8a-128-gb.jpg",
+  "google pixel 9 pro 128 gb": "google-pixel-9-pro-128-gb.jpg",
+  "hp probook 450 g10": "hp-probook-450-g10.jpg",
+  "hyperx alloy origins core": "hyperx-alloy-origins-core.jpg",
+  "hyperx cloud ii": "hyperx-cloud-II.jpg",
+  "hyperx pulsefire haste 2": "hyperx-pulsefire-haste-2.jpg",
+  "jbl tune 500": "jbl-tune-500.jpg",
+  "jbl tune 510bt": "jbl-tune-510bt.jpg",
+  "keychron k2 v2": "keychron-k2-v2.webp",
+  "lenovo ideapad slim 3 15": "lenovo-ideapad-slim-3-15.jpg",
+  "lenovo legion 5 16irx9": "lenovo-legion-5-16irx9.webp",
+  "lenovo thinkpad e14 gen 5": "lenovo-thinkpad-e14-gen-5.jpg",
+  "logitech g413 se": "logitech-g413-se.jpg",
+  "logitech g502 hero": "logitech-g502-hero.jpg",
+  "logitech k120": "logitech-k120.jpg",
+  "logitech k380": "logitech-k380.jpg",
+  "logitech m185": "logitech-m185.jpg",
+  "logitech m650 signature": "logitech-m650-signature.jpg",
+  "logitech m90": "logitech-m90.jpg",
+  "logitech mx master 3s": "logitech-mx-master-3s.jpg",
+  "logitech mx mechanical": "logitech-mx-mechanical.jpg",
+  "microsoft bluetooth mouse": "microsoft-bluetooth-mouse.jpg",
+  "microsoft designer compact keyboard": "microsoft-keyboard.jpg",
+  "motorola moto g84 5g 256 gb": "motorola-moto-g84-5g-256-gb.png",
+  "nothing phone (2a) 128 gb": "nothing-phone-2a-128-gb.png",
+  "razer blackwidow v4 x": "razer-blackwidow-v4-x.jpg",
+  "razer deathadder essential": "razer-deathadder-essential.png",
+  "razer viper v3 pro": "razer-viper-v3-pro.jpg",
+  "redragon k552 kumara": "redragon-k552-kumara.png",
+  "samsung galaxy a15 4g 128 gb": "samsung-galaxy-a15-4g-128-gb.jpg",
+  "samsung galaxy a35 5g 128 gb": "samsung-galaxy-a35-5g-128-gb.jpg",
+  "samsung galaxy buds fe": "samsung-galaxy-buds-fe.jpg",
+  "samsung galaxy s24 256 gb": "samsung-galaxy-s24-256-gb.png",
+  "samsung galaxy s25 ultra 256 gb": "samsung-galaxy-s25-ultra-256-gb.jpg",
+  "sony mdr-zx110": "sony-mdr-zx110.jpg",
+  "sony wh-1000xm5": "sony-wh-1000xm5.png",
+  "sony wh-ch720n": "sony-wh-ch720n.jpg",
+  "steelseries rival 3": "steelseries-rival-3.jpg",
+  "xiaomi redmi note 13 4g 128 gb": "xiaomi-redmi-note-13-4g-128-gb.jpg"
+};
+export function productImage(product) {
+  const file = localProductImages[(product?.name ?? '').trim().toLowerCase()];
+  return file ? `/products/${file}` : product?.imageUrl ?? '';
+}
